@@ -1,0 +1,19 @@
+{
+  "latestVersionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/allnova-studio/ir-cutlist/releases/download/v1.0/IR-CutList-v1.0.apk",
+  "sha256": "04b35acbdd59395dda05707b4a13f7ee8e0c8d2145581608967584f09a24049e",
+  "mandatory": false,
+  "notes": "First release.",
+  "whatsNew": [
+    {
+      "title": "Sheet cutting, sorted",
+      "detail": "Best layout, least waste"
+    },
+    {
+      "title": "Bug fixes and improvements",
+      "detail": "For a better experience"
+    }
+  ],
+  "releasedAt": "2027-01-01"
+}
